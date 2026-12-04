@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" id="root_html" class="WoB">
+  
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="me" href="https://mas.to/@ncb"></link>
+		<title>Interstellar Boats</title>
+    <meta name="description" content="Code, Dumb Jokes, Loose Space Themes, etc. " />
+    <link rel="shortcut icon"  href="https://interstellar.boats/favicon.ico" />
+    <link rel="alternate" type="application/atom+xml" title="RSS" href="https://interstellar.boats/atom.xml">
+
+    <!-- If you are concerned about the dark/lightmode switch, me too.... -->
+    <script src="/themes.js" loading="lazy"></script>
+    <script src="/moon.js" ></script>
+    <noscript><style>.sun{ display: none }</style></noscript>
+    <link rel="stylesheet" href="/style.css">
+
+    <meta property="og:site_name" content="Interstellar Boats">
+      <meta name="author" content="no" />
+      <meta property="og:title" content="Interstellar Boats">
+      <meta property="og:description" content="Code, Dumb Jokes, Loose Space Themes, etc. ">
+      <meta property="og:url" content="https://interstellar.boats">
+      <meta property="og:image" content="">
+
+      
+
+      
+      
+    
+ </head>
+  
+
+  <body>
+		<main id="main" role="main">
+  		<div class="sun_container">
+        <div id="moon" class="moon moon_increasing" onclick="cycleTheme()" title="Toggle between light and dark modes.">
+          <div id="earth" class="earth">
+            <div id="sun" class="sun"></div>
+          </div>
+        </div>
+    </div>
+      <div style="display:flex; flex-direction: row;">
+        <div>
+          <div class="logo" >
+      		    <a href="https://interstellar.boats" title="Home">
+            INTERSTELLAR.BOATS
+            </a>
+          </div>
+      
+		    <header role="banner">
+   		    <div style="margin-top:0;">
+              <div style="display:flex;flex-direction:column;">
+               
+                <nav class="navbar" role="navigation">
+                  
+                    <a href="https://interstellar.boats">home</a>
+                  
+                    <a href="https://interstellar.boats#archive">archive</a>
+                  
+                    <a href="https://interstellar.boats/projects">projects</a>
+                  
+                    <a href="https://interstellar.boats/galaxy">galaxy</a>
+                  
+                    <a href="https://interstellar.boats/about">about</a>
+                  
+                    <a href="https://interstellar.boats/rss.xml">rss</a>
+                  
+                </nav>
+                
+              </div>
+    	 	      <br />
+     		  </div>
+      	</header>
+   		
+    	
+
+<article>
+  <h2>
+    <a href="https:&#x2F;&#x2F;interstellar.boats&#x2F;2026-december-adventure&#x2F;">
+        December Adventure 2026
+    </a>
+  </h2>
+  <h1 id="day-0">Day 0</h1>
+<p>Tomorrow begins the December Adventure! Following the same pattern of
+<a href="/2026-03-december-adventure">this past March</a>, <a href="/2025-decemberadventure">2025</a>, and <a href="/2024-12-decemberadventure">2024</a>, I don't know precisely what I'll be working on.</p>
+<p>This year I will be doing a few traditional coding challenge type things to get some practice in for interviews and the like, probably through the <a rel="noopener" target="_blank" href="https://adventofcode.com/">advent of code</a>. I don't really like them, but some employers do. To make it more enjoyable and effective as a bit of practice I'll be creating some reflections on my solutions here as well.</p>
+<p>The rest of the days will be pulled from a variety of things:</p>
+<ul>
+<li>A few book focused posts, pending a few finishing a few books</li>
+<li>Some updates to this site, focused mostly around a gallery page</li>
+<li>Possibly some <a href="/photoroto">Photoroto</a> improvements</li>
+<li>Music, photo and other noodling</li>
+<li>Whatever else catches my fancy</li>
+</ul>
+<h1 id="day-1">Day 1</h1>
+<p>Advent of Code Day 1 completed, with only one mild headache of my own doing!</p>
+<p>Something lead to the program not properly counting the numbers provided in the input initially. It turns out I had defined the counter outside of the callback, and within the callback things seemed to function as intended, but once I was done reading in the data the counter seemed to reset. Based on some <a rel="noopener" target="_blank" href="https://stackoverflow.com/questions/10058814/get-data-from-fs-readfile">research</a> beyond <a rel="noopener" target="_blank" href="https://nodejs.org/learn/manipulating-files/reading-files-with-nodejs">the docs</a>, my suspicions that this was async/await related seem confirmed.</p>
+<p>Properly dealing with async/await is more effort than I was putting in for today's challenge, and I already was reading in the file fine, so my workaround was to move the rest of the logic for the problem into the callback function itself. This got everything working as expected, after attending to some of bounds indexing on the second part.</p>
+<p>Otherwise today: re-settling after Thanksgiving travel, reviewing some code stuffs for a friend, and got a nice run &amp; workout in w/ another friend.</p>
+<p>Oh, I also put up this page. I'd drafted Day 0 but didn't get around to publishing it last night.</p>
+<h1 id="day-2">Day 2</h1>
+<p>AOC Day 2 done before bed last night. Not much to say on it. Happy with the lookup table sorting method for part 2, and this is a nice confidence boost after struggling with challenges in the past. I know they tend to ramp up, so will enjoy this while it lasts.</p>
+<p>Otherwise, this left Day 2 open for more fun bits of adventure...</p>
+<p>And yet, I used it hardly at all for this adventure. Some side project progress with friend, job search stuff, a nice but not too long of run, followed lastly by a run through of Celeste. It's one my favorite games. So that was nice to enjoy for a bit over an hour (not a pr for that run)</p>
+<p>And in the last few minutes before I went to bed I worked on a bit of the next book post, made some good progress on it.</p>
+<h1 id="day-3">Day 3</h1>
+<p>This one was a step up in complexity, so I decided I need some type support from my editor. Apparently you can <a href="/just">just</a> pass in Typescript to node and it works (relying on the 'ExperimentalWarning: Type Stripping' feature).</p>
+<p>For part 2, trigonometry ended up being the solution and I'm pretty happy with how it worked out. Lots of edge cases around the indexing and my final solution had a bug flooring the generated coordinates rather than rounding. (And several between the start and finish around indexing.)</p>
+<p>And for the rest of my adventure, more work on the next book post. It's coming along nicely, but still needs a few more passes.</p>
+<h1 id="day-4">Day 4</h1>
+<p>Completed part 1 of the AOC coding challenge. Very inefficient solution that took ~8 minutes to run, but it give the correct answer in the end. Part two required solving the same problem, on much larger input, scaling in exactly the worst way it could for my existing solution, so I took a break to re-consider how to go about this.</p>
+<p>I then rest of my adventure time, I fixed a keyboard. It had been sitting in a closet for a while with a single key stuck and unusable. Working on it required going unscrewing everything from the back to the front of the keyboard, being careful not to break any ribbon cables along the way.</p>
+<p>Luckily the problem was entirely physical, the key was only popped out of place, so nothing needed to be replaced. The section of keys needed to be removed and re attached, but they slotted back into place no problem.</p>
+<p>Now, the keyboard works as good as new. If only I knew how to actually play piano.</p>
+
+  
+  
+
+</article>
+
+      <div id="footer" >
+        <div style="text-align: center;padding:100px">
+        ~
+        </div>
+      </div>
+      </div>
+   </main>
+    
+    
+  </body>
+</html>
